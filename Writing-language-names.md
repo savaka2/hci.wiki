@@ -28,4 +28,4 @@ For documentation, see each language's original webpage, linked from [[Supported
 
 ## Notes
 
-FIS is only valid immediately before the letter H (it must spell FISH)
+"FIS" is only valid immediately before the letter H (it must spell "FISH")
