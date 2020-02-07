@@ -2,7 +2,7 @@ You can write a custom language name to, for example, use features of multiple l
 
 * Does not add more than one instruction of the same character(s)
 * Does not both contain "2D" and add an instruction that is more than one character long
-* Does not contain any characters that do not make up tokens
+* Does not contain any text other than tokens
 
 # Tokens
 
