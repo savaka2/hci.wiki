@@ -23,5 +23,9 @@ For documentation, see each language's original webpage, linked from [[Supported
 | X     | CHIQRSX9+ | `x`                                              |                                        |
 | B     | HQ9+B     | `b`                                              |                                        |
 | 2D    | HQ9+2D    | `>` `<` `^` `v`                                  | Enables 2D mode                        |
-| FISH  | FISHQ9+   | `i` `d` `s` `o` `k` `h`                          | Enables deadfish accumulator tradition |
+| FIS   | FISHQ9+   | `i` `d` `s` `o` `k`                              | Enables deadfish accumulator tradition |
 | H9F   | H9F       | `<` `>` `+` `-` `[` `]` `,` `.` `h` `q` `9` `dt` | Doubles bf tape size to 60000          |
+
+## Notes
+
+FIS is only valid immediately before the letter H (it must spell FISH)
