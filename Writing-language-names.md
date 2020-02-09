@@ -1,7 +1,7 @@
 You can write a custom language name to, for example, use features of multiple languages, or remove features from a language. Each language name consists of tokens, which each add one or more instructions. A language name is valid if it:
 
 * Does not add more than one instruction of the same character(s)
-* Does not both contain "2D" and add an instruction that is more than one character long
+* Does not both use 2D mode and add an instruction that is more than one character long
 * Does not contain any text other than tokens
 
 # Tokens
