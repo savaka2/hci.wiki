@@ -8,23 +8,23 @@ You can write a custom language name to, for example, use features of multiple l
 
 For documentation, see each language's original webpage, linked from [[Supported languages]].
 
-| Token | Language  | Instruction(s)                                   | Additional behavior                    |
-|-------|-----------|--------------------------------------------------|----------------------------------------|
-| H     | HQ9+      | `h`                                              |                                        |
-| Q     | HQ9+      | `q`                                              |                                        |
-| 9     | HQ9+      | `9`                                              |                                        |
-| +     | HQ9+      | `+`                                              |                                        |
-| ++    | HQ9++     | `+` `++`                                         |                                        |
-| +-    | HQ9+-     | `+` `++` `-`                                     |                                        |
-| C     | CHIQRSX9+ | `c`                                              |                                        |
-| I     | CHIQRSX9+ | `i`                                              |                                        |
-| R     | CHIQRSX9+ | `r`                                              |                                        |
-| S     | CHIQRSX9+ | `s`                                              |                                        |
-| X     | CHIQRSX9+ | `x`                                              |                                        |
-| B     | HQ9+B     | `b`                                              |                                        |
-| 2D    | HQ9+2D    | `>` `<` `^` `v`                                  | Enables 2D mode                        |
-| FIS   | FISHQ9+   | `i` `d` `s` `o` `k`                              | Enables deadfish accumulator tradition |
-| H9F   | H9F       | `<` `>` `+` `-` `[` `]` `,` `.` `h` `q` `9` `dt` | Doubles bf tape size to 60000          |
+| Token | Language  | Instruction(s)                                   | Additional behavior           |
+|-------|-----------|--------------------------------------------------|-------------------------------|
+| H     | HQ9+      | `h`                                              |                               |
+| Q     | HQ9+      | `q`                                              |                               |
+| 9     | HQ9+      | `9`                                              |                               |
+| +     | HQ9+      | `+`                                              |                               |
+| ++    | HQ9++     | `+` `++`                                         |                               |
+| +-    | HQ9+-     | `+` `++` `-`                                     |                               |
+| C     | CHIQRSX9+ | `c`                                              |                               |
+| I     | CHIQRSX9+ | `i`                                              |                               |
+| R     | CHIQRSX9+ | `r`                                              |                               |
+| S     | CHIQRSX9+ | `s`                                              |                               |
+| X     | CHIQRSX9+ | `x`                                              |                               |
+| B     | HQ9+B     | `b`                                              |                               |
+| 2D    | HQ9+2D    | `>` `<` `^` `v`                                  | Enables 2D mode               |
+| FIS   | FISHQ9+   | `i` `d` `s` `o` `k`                              | Enables deadfish behaviors    |
+| H9F   | H9F       | `<` `>` `+` `-` `[` `]` `,` `.` `h` `q` `9` `dt` | Doubles bf tape size to 60000 |
 
 ## Notes
 
