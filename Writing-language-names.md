@@ -25,6 +25,7 @@ For documentation, see each language's original webpage, linked from [[Supported
 | 2D    | HQ9+2D    | `>` `<` `^` `v`                                  | Enables 2D mode               |
 | FIS   | FISHQ9+   | `i` `d` `s` `o` `k`                              | Enables deadfish behaviors    |
 | H9F   | H9F       | `<` `>` `+` `-` `[` `]` `,` `.` `h` `q` `9` `dt` | Doubles bf tape size to 60000 |
+| FTC   | HQ9FTC    | `f` `t` `c` `2` `+` `>` `m` `r`                  | Enables 2D mode and entropy   |
 | F     | HQ9F+     | `f`                                              |                               |
 
 ## Notes
