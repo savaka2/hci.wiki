@@ -10,4 +10,5 @@ The following languages are supported.
 * [FISHQ9+](https://esolangs.org/wiki/FISHQ9%2B)
 * [+](https://esolangs.org/wiki/%2B)
 * [H9F](https://esolangs.org/wiki/Hq9eFuck)
+* [HQ9FTC](https://esolangs.org/wiki/HQ9funge)
 * [HQ9F+](https://esolangs.org/wiki/HQ9F%2B)
